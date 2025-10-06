@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Televisions</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Go to Home">
+      <img src="PowerIcon.png" alt="Power logo"/>
+      <span>EnergySense</span>
+    </a>
+    <nav class="top-nav" aria-label="Primary">
+      <a class="nav-link" data-page="home" href="index.html">Home</a>
+      <a class="nav-link" data-page="televisions" href="televisions.html">Televisions</a>
+      <a class="nav-link" data-page="about" href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <article class="feature-article" aria-labelledby="tv-title">
+      <h1 id="tv-title">Televisions: picture quality without the power bill sting</h1>
+      <p>
+        Modern TVs vary widely in energy use. Technology choice, screen size, brightness settings,
+        and daily usage hours all influence how much electricity they draw in Australian homes.
+      </p>
+      <section aria-labelledby="tv-choose">
+        <h2 id="tv-choose">Choose an efficient screen next time</h2>
+        <ul>
+          <li>Compare the Energy Rating Label and annual <code>kWh</code> figure before you buy.</li>
+          <li>Newer LED and mini-LED models typically use less energy than older plasma or LCD sets.</li>
+          <li>Extreme HDR brightness settings can increase power draw during normal viewing.</li>
+          <li>A 55 to 65-inch TV often balances screen presence with reasonable energy demand.</li>
+        </ul>
+      </section>
+    </article>
+    <article class="feature-article" aria-labelledby="tv-data-title">
+      <h2 id="tv-data-title">TV Energy Insights: Data Story</h2>
+      <p>
+        These visuals summarise the Australian Government’s Television Energy Rating dataset.
+        The goal is to help Australian consumers balance picture quality, size, and running costs.
+        Counts reflect models in the dataset (not sales volumes), so treat them as indicative.
+      </p>
+
+      <section aria-labelledby="size-freq">
+        <h3 id="size-freq">What screen sizes appear most often?</h3>
+        <img src="charts/most_common_screensize.png" alt="Bar chart of TV screen sizes by frequency; 55-inch is the most common">
+        <p><strong>Takeaway:</strong> 55-inch models appear most frequently, with strong representation from mid-range sizes around 42–50 inches.</p>
+      </section>
+
+      <section aria-labelledby="tech-share">
+        <h3 id="tech-share">Which display technologies are most common?</h3>
+        <img src="charts/screen_tech_available.png" alt="Pie chart of TV technology share in the dataset; LED/LCD dominates">
+        <p><strong>Takeaway:</strong> LED/LCD dominates the dataset; OLED is present but a smaller share.</p>
+      </section>
+
+      <section aria-labelledby="tech-power">
+        <h3 id="tech-power">Which screen type tends to use the least power?</h3>
+        <img src="charts/tech_consumes_least_power.png" alt="Bar chart comparing median power by technology; LED/LCD lower than OLED">
+        <p><strong>Takeaway:</strong>LED-LCD televisions are the most energy-efficient, whereas OLED screens tend to draw a bit more power.</p>
+      </section>
+
+      <section aria-labelledby="brand-presence">
+        <h3 id="brand-presence">Which brands dominate the market?</h3>
+        <img src="charts/which_brands_have_largest.png" alt="Horizontal bar chart of brands by number of models; Samsung, Kogan, LG lead">
+        <p><strong>Takeaway:</strong> Brands like Samsung, Kogan, and LG have the largest number of listed models in the dataset.</p>
+      </section>
+
+      <section aria-labelledby="size-vs-power">
+        <h3 id="size-vs-power">How does screen size relate to power use?</h3>
+        <img src="charts/screen_size_vs_power.png" alt="Scatter plot of screen size versus average power use for Australian TVs">
+        <p><strong>Takeaway:</strong> Larger televisions clearly draw more power on average. As screen size increases, average power rises almost linearly, showing a strong positive relationship.</p>
+      </section>
+
+      <section aria-labelledby="stars-vs-size">
+        <h3 id="stars-vs-size">Do bigger TVs always get worse star ratings?</h3>
+        <img src="charts/screen_size_vs_star_rating.png" alt="Scatter plot of screen size versus star rating for Australian TVs">
+        <p><strong>Takeaway:</strong> Star ratings are spread across all screen sizes. Bigger TVs can still achieve high efficiency ratings when designed well and used in energy-saving modes.</p>
+      </section>
+
+      <section aria-labelledby="tv-conclusion">
+        <h3 id="tv-conclusion">What this means when you buy</h3>
+        <p>
+          Balance size, picture goals, and efficiency. A 55-inch LED/LCD TV is a common, practical choice for many lounges,
+          typically with lower running costs than larger or ultra-bright sets. Always check the Energy Rating Label
+          (star rating and annual <code>kWh</code>) and use eco/brightness settings that fit your room.
+        </p>
+      </section>
+    </article>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> · Min Thaw Khant · GenAI-assisted content/code noted above</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
